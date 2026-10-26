@@ -29,6 +29,8 @@ keeps a dated list of its own known weaknesses.
 
 ## Projects
 
+[![AI-Atlas](https://getaiatlas.com/api/badge/Mubder)](https://getaiatlas.com/u/Mubder)
+
 ### [Kazma](https://github.com/Mubder/kazma) — the flagship
 
 *Open source (MIT) · v0.11 · Beta until 1.0*
