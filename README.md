@@ -32,7 +32,7 @@ keeps a dated list of its own known weaknesses.
 
 ### [Kazma](https://github.com/Mubder/kazma) — the flagship
 
-*Open source (MIT) · v0.11 · Beta until 1.0*
+*Open source (MIT) · v0.21.2 · Beta until 1.0*
 
 A self-hosted AI agent platform, bilingual by design: English and Arabic as
 equal first-class citizens, not Arabic as a nice-to-have. One agent serves you
