@@ -29,32 +29,34 @@ keeps a dated list of its own known weaknesses.
 
 ## Projects
 
-
 ### [Kazma](https://github.com/Mubder/kazma) — the flagship
 
-*Open source (MIT) · v0.21.2 · Beta until 1.0*
+*Open source (MIT) · v0.21.2*
 
 A self-hosted AI agent platform, bilingual by design: English and Arabic as
 equal first-class citizens, not Arabic as a nice-to-have. One agent serves you
-across the web, the terminal, the CLI and your messaging apps (Telegram,
-Discord, Slack), and around it sits a full workbench:
+across the web, the terminal, the CLI, your editor and your messaging apps
+(WhatsApp, Telegram, Discord, Slack), and around it sits a full workbench:
 
 - **Web IDE** for working in your repositories;
 - **X Studio** for composing, scheduling and managing X posts through the official API;
 - **Knowledge Base** that grounds answers in your own documents and sources;
-- **Deep Research**, a multi-source pipeline that produces full research papers, not quick search answers.
+- **Deep Research**, a multi-source pipeline that produces full research papers, not quick search answers;
+- **Mail, calendar and reminders** across Gmail, Outlook and IMAP, delivered back to the chat you asked from.
 
-It is built for developers, operators and technical teams who want an agent
-that actually works for them: long-term memory, human approval before
-anything risky runs, and your own infrastructure. It is the most mature of my
-projects, with more than 12,000 tests, a clean security audit, and a live
-install I depend on every day. I keep the public release labelled Beta until
-1.0, out of discipline more than doubt.
+It runs on any model, including one running locally in Ollama or LM Studio,
+and it reads voice notes, images and documents in the chat. It is built for
+developers, operators and technical teams who want an agent that actually
+works for them: long-term memory, human approval before anything risky runs,
+and your own infrastructure. It is the most mature of my projects, with
+34,850 tests, OpenSSF Best Practices, signed releases, and a live install I
+depend on every day. The public line stays on 0.x until 1.0, out of
+discipline more than doubt.
 
 <a href="https://github.com/Mubder/kazma"><img src="https://raw.githubusercontent.com/Mubder/kazma/main/docs/screenshots/chat-en.png" alt="Kazma's chat: an answer with the memory it used and the steps it took" width="100%"></a>
 
 **Get started:** [Install](https://github.com/Mubder/kazma#quick-start) ·
-[Documentation](https://kazma.ai/docs/) · [Live demo](https://kazma-demo.fly.dev/) ·
+[Documentation](https://kazma.ai/docs/) ·
 [Security results](https://kazma.ai/docs/security/prompt-injection/)
 
 `Python` · `LangGraph` · `FastAPI` · `PostgreSQL` · `SQLite` · `Textual` · `Alpine.js`
