@@ -15,7 +15,6 @@ _Last updated: 2026-12-07_
 - No decisions logged yet.
 
 ## Notes
-- docs(profile): sync Kazma metrics â€” 9,585 tests (0 failures), ~490K LOC, 3,628+ commits
 - Refresh profile README
 - Profile: add X accounts
 - Profile: link buttons instead of counts, Kazma screenshot, LFGAlert
@@ -25,9 +24,11 @@ _Last updated: 2026-12-07_
 - Update README.md
 - Update README.md
 - Bring the profile's Kazma section in line with v0.21.2.
+- Merge: Merge branch 'main' of https://github.com/Mubder/Mubder
 
 ## Key files
 - `README.md`
+- `//github.com`
 
 ## Open questions
 - None logged yet.
