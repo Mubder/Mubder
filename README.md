@@ -23,6 +23,8 @@ Kazma publishes prompt-injection results on a public benchmark, including result
 
 ## Projects
 
+---
+
 ### [Kazma](https://github.com/Mubder/kazma) — the flagship self-hosted AI agent platform
 
 *Open source (MIT) · v0.22.0 · 38,831 tests · English + Arabic as equals*
@@ -48,6 +50,8 @@ Kazma is a self-hosted agent that remembers you, reads voice notes, images and d
 
 **Tech:** `Python` · `LangGraph` · `FastAPI` · `PostgreSQL` · `SQLite` · `Textual` · `Alpine.js` · `MCP` · `pgvector` · `sqlite-vec`
 
+---
+
 ### ShipX — one AI layer for a merchant's whole business
 
 *Private · Kuwaiti commerce intelligence · active development*
@@ -69,6 +73,8 @@ ShipX is a unified commerce intelligence platform for merchants: one AI layer ov
 
 **Tech:** `FastAPI` · `SQLAlchemy` · `PostgreSQL 16` · `pgvector` · `Redis` · `NVIDIA NIM` · `NeMo RAG` · `RAPIDS` · `Morpheus` · `WhatsApp Business API` · `Instagram` · `SendGrid` · `Stripe` · `Docker`
 
+---
+
 ### HypertFit — AI-coached fitness platform for Gulf athletes and coaches
 
 *Private · v1.1.0 · Arabic + English · Kuwait-focused*
@@ -87,6 +93,8 @@ HypertFit is an AI-coached fitness platform for trainees, coaches, store owners,
 **Recently in HypertFit:** EN/AR showcase across tabs/profiles/themes, check-in rule fixes, Western digit rendering, phone layout fixes, media playback fixes, localization corrections, and security/runtime hardening.
 
 **Tech:** `Vite` · `React 19` · `Expo SDK 57` · `React Native` · `Fastify 5` · `MongoDB` · `Node` · `TypeScript` · `Tailwind` · `Capacitor` (internal only)
+
+---
 
 ### KCA — Knowledge Capital Atlas
 
@@ -109,6 +117,8 @@ Employees get a workspace and sub-agent that turns conversations into tasks, tra
 
 **Tech:** `FastAPI` · `Python 3.12` · `Next.js 15` · `React 19` · `SQLite` · `PostgreSQL` · `pgvector` · `Neo4j` · `Qdrant` · `APScheduler`
 
+---
+
 ### [IndexArc](https://github.com/Mubder/IndexArc) — portable local vault + AI assistant
 
 *Open source (GPL-3.0-only) · v2.1.0 · local-first · zero telemetry*
@@ -130,6 +140,8 @@ IndexArc is a portable, ultra-secure personal vault and AI intelligence suite fo
 - **Desktop + web**: Electron, TypeScript, React, Vite, Express, SQLite, Rust `vault-core`; Windows, macOS, Linux; Windows portable + installer; CLI standalone.
 
 **Current checkout includes unreleased work** in `CHANGELOG.md`, including encrypted SQLite per-row storage, applications/environments, standalone CLI, copy controls, expiry/rotation, backups, and hardening. Package version in `package.json` is `2.1.0`.
+
+---
 
 ### Wenah (askwenah) — Kuwait shop and service discovery
 
